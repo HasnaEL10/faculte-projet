@@ -17,4 +17,4 @@ jobs:
           java-version: '21'
           cache: maven
       - name: Compile and run tests
-        run: ./mvnw --batch-mode --no-transfer-progress clean verify
+        run: bash ./mvnw --batch-mode --no-transfer-progress clean verify
